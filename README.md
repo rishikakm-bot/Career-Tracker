@@ -40,8 +40,8 @@ LangGraph connects the four steps into one agent (`graph.py`), and Streamlit is 
 ## Run it yourself
 
 ```
-git clone https://github.com/YOUR-NAME/career-prep-agent
-cd career-prep-agent
+git clone https://github.com/rishikakm-bot/Career-Tracker.git
+cd Career-Tracker
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
