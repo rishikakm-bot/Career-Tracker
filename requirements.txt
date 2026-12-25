@@ -14,3 +14,4 @@ uuid-utils==1.2.0 #unique identifiers for objects and data structures-allocates 
 
 
 orjson==3.13.0
+tokenizers<1
