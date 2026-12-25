@@ -57,7 +57,7 @@ except Exception:
 
 MY_NAME = os.getenv("MY_NAME", "").strip() or "My"
 OWNER = f"{MY_NAME}'s" if MY_NAME != "My" else "My"
-MAX_RUNS = 3  # runs per visitor, so your free quota lasts
+MAX_RUNS = 10  # runs per visitor, so your free quota lasts
 
 TITLE = f"AI Career Prep Agent · {MY_NAME}" if MY_NAME != "My" else "AI Career Prep Agent"  # the browser tab
 LOGO = HERE / "logo.png"  # the tab icon
